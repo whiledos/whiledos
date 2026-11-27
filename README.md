@@ -7,8 +7,8 @@
 
 ### hey, i'm while
 
-turning random ideas into working software · open source · self-hosted · fast<br>
-building **Macify** and **DoShelf**, learning **Rust** and **x86-64 assembly** between power outages ⚡
+turning random ideas into working software · open source · fast<br>
+building **Macify**, learning **Rust** and **x86-64 assembly** between power outages ⚡
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/clock-dark.svg" />
@@ -65,13 +65,12 @@ fn main() {
 ![Proxmox](https://img.shields.io/badge/Proxmox-21262d?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Forgejo](https://img.shields.io/badge/Forgejo-21262d?style=for-the-badge&logo=forgejo&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=white)
-![FastPanel](https://img.shields.io/badge/FastPanel-21262d?style=for-the-badge)
-
 #### tools
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-21262d?style=for-the-badge&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-21262d?style=for-the-badge)
 ![OpenCode](https://img.shields.io/badge/OpenCode-21262d?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-21262d?style=for-the-badge&logo=google&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-21262d?style=for-the-badge)
 
 <picture>
