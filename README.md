@@ -1,54 +1,84 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="while: a 5-stage CPU pipeline running an infinite loop" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/grid-dark.svg" />
+  <img src="./assets/grid-light.svg" width="720" alt="while" />
+</picture>
 
-<br><br>
-
-<code>while (idea) { build(idea); }</code>
+### hey, i'm while
 
 turning random ideas into working software · open source · self-hosted · fast<br>
-lately learning **rust** and **x86-64 assembly**, in between scheduled power outages
+building **Macify** and **DoShelf**, learning **Rust** and **x86-64 assembly** between power outages ⚡
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/clock-dark.svg" />
+  <img src="./assets/clock-light.svg" width="100%" alt="" />
+</picture>
 
-<img src="./assets/rustc.svg" width="100%" alt="cargo run: error E0382, borrow of moved value power" />
+<table>
+<tr>
+<td>
 
-<img src="./assets/clock.svg" width="100%" alt="" />
+```asm
+while:
+    mov   rdi, [idea]
+    call  build
+    call  ship
+    inc   rcx          ; ++projects
+    jmp   while        ; forever
+```
 
-### `section .bss` <sub>; uninitialized, filling up</sub>
+</td>
+<td>
 
-![Rust](https://img.shields.io/badge/Rust-0C0A07?style=for-the-badge&logo=rust&logoColor=FFB000)
-![x86-64 ASM](https://img.shields.io/badge/x86--64_ASM-0C0A07?style=for-the-badge&logo=intel&logoColor=FFB000)
+```rust
+fn main() {
+    let power = Grid::connect(); // 4h on, 4h off
+    learn(Lang::Rust, power);
+    learn(Lang::Asm, power);
+    // error[E0382]: borrow of moved value: `power`
+}
+```
 
-### `section .text` <sub>; what i write</sub>
+</td>
+</tr>
+</table>
 
-![Lua](https://img.shields.io/badge/Lua-0C0A07?style=for-the-badge&logo=lua&logoColor=FFB000)
-![Python](https://img.shields.io/badge/Python-0C0A07?style=for-the-badge&logo=python&logoColor=FFB000)
-![Node.js](https://img.shields.io/badge/Node.js-0C0A07?style=for-the-badge&logo=nodedotjs&logoColor=FFB000)
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-0C0A07?style=for-the-badge&logo=robloxstudio&logoColor=FFB000)
-![Bash](https://img.shields.io/badge/Bash-0C0A07?style=for-the-badge&logo=gnubash&logoColor=FFB000)
-![Git](https://img.shields.io/badge/Git-0C0A07?style=for-the-badge&logo=git&logoColor=FFB000)
+#### learning
 
-### `section .data` <sub>; where it runs</sub>
+![Rust](https://img.shields.io/badge/Rust-21262d?style=for-the-badge&logo=rust&logoColor=white)
+![x86-64 ASM](https://img.shields.io/badge/x86--64_ASM-21262d?style=for-the-badge&logo=intel&logoColor=white)
 
-![Windows](https://img.shields.io/badge/Windows-0C0A07?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGQjAwMCIgZD0iTTAgMGgxMXYxMUgwek0xMyAwaDExdjExSDEzek0wIDEzaDExdjExSDB6TTEzIDEzaDExdjExSDEzeiIvPjwvc3ZnPg==)
-![Debian](https://img.shields.io/badge/Debian-0C0A07?style=for-the-badge&logo=debian&logoColor=FFB000)
-![Proxmox](https://img.shields.io/badge/Proxmox-0C0A07?style=for-the-badge&logo=proxmox&logoColor=FFB000)
-![Forgejo](https://img.shields.io/badge/Forgejo-0C0A07?style=for-the-badge&logo=forgejo&logoColor=FFB000)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0C0A07?style=for-the-badge&logo=cloudflare&logoColor=FFB000)
-![FastPanel](https://img.shields.io/badge/FastPanel-0C0A07?style=for-the-badge)
+#### languages
 
-### `section .rodata` <sub>; tools that type along</sub>
+![Lua](https://img.shields.io/badge/Lua-21262d?style=for-the-badge&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-21262d?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-21262d?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-21262d?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-21262d?style=for-the-badge&logo=git&logoColor=white)
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-0C0A07?style=for-the-badge&logo=claude&logoColor=FFB000)
-![Codex](https://img.shields.io/badge/Codex-0C0A07?style=for-the-badge)
-![OpenCode](https://img.shields.io/badge/OpenCode-0C0A07?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-0C0A07?style=for-the-badge)
+#### infra
 
-<img src="./assets/clock.svg" width="100%" alt="" />
+![Windows](https://img.shields.io/badge/Windows-21262d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTF2MTFIMHpNMTMgMGgxMXYxMUgxM3pNMCAxM2gxMXYxMUgwek0xMyAxM2gxMXYxMUgxM3oiLz48L3N2Zz4=)
+![Debian](https://img.shields.io/badge/Debian-21262d?style=for-the-badge&logo=debian&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-21262d?style=for-the-badge&logo=proxmox&logoColor=white)
+![Forgejo](https://img.shields.io/badge/Forgejo-21262d?style=for-the-badge&logo=forgejo&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=white)
+![FastPanel](https://img.shields.io/badge/FastPanel-21262d?style=for-the-badge)
 
-`jmp` [whiledo.xyz](https://whiledo.xyz) · [telegram](https://t.me/whilechannel) · [discord](https://discord.com/users/1349432967285706782)
+#### tools
 
-<sub><code>; eof · still looping</code></sub>
+![Claude Code](https://img.shields.io/badge/Claude_Code-21262d?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-21262d?style=for-the-badge)
+![OpenCode](https://img.shields.io/badge/OpenCode-21262d?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-21262d?style=for-the-badge)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/clock-dark.svg" />
+  <img src="./assets/clock-light.svg" width="100%" alt="" />
+</picture>
+
+[whiledo.xyz](https://whiledo.xyz) · [telegram](https://t.me/whilechannel) · [discord](https://discord.com/users/1349432967285706782)
 
 </div>
