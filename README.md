@@ -63,7 +63,6 @@ fn main() {
 ![Windows](https://img.shields.io/badge/Windows-21262d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTF2MTFIMHpNMTMgMGgxMXYxMUgxM3pNMCAxM2gxMXYxMUgwek0xMyAxM2gxMXYxMUgxM3oiLz48L3N2Zz4=)
 ![Debian](https://img.shields.io/badge/Debian-21262d?style=for-the-badge&logo=debian&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-21262d?style=for-the-badge&logo=proxmox&logoColor=white)
-![Forgejo](https://img.shields.io/badge/Forgejo-21262d?style=for-the-badge&logo=forgejo&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=white)
 #### tools
 
